@@ -1,0 +1,18 @@
+{
+    "sourceFile": "src/components/ProgramsSection.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1779775534217,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1779775534217,
+            "name": "Commit-0",
+            "content": "import AmanigeneralImage from \"../assets/Images/Amanigeneral.jpeg\";\nimport AmanikidsImage from \"../assets/Images/Amanikids.jpeg\";\nimport KidsgenImage from \"../assets/Images/kidsgen.jpeg\";\n\nconst programs = [\n  {\n    title: \"Residential Care\",\n    text: \"Safe housing and round-the-clock support for children who need a stable place to call home.\",\n    image: AmanigeneralImage,\n  },\n  {\n    title: \"Educational Development\",\n    text: \"Classroom learning, tutoring, and life skills that open doors to a brighter future.\",\n    image: AmanikidsImage,\n  },\n  {\n    title: \"Healthcare & Well-being\",\n    text: \"Check-ups, counseling, and wellness programs that care for the whole child.\",\n    image: KidsgenImage,\n  },\n];\n\nfunction ProgramsSection({ showHeading = true }) {\n  return (\n    <section className=\"programs-band\">\n      <div className=\"container\">\n        {showHeading && (\n          <header className=\"section-head\">\n            <h2 className=\"section-head__title\">Our Programs</h2>\n            <p className=\"section-head__lead\">\n              Holistic care designed to meet children where they are—and help them flourish.\n            </p>\n          </header>\n        )}\n\n        <div className=\"programs-row\">\n          {programs.map(({ title, text, image }) => (\n            <article key={title} className=\"program-item\">\n              <div className=\"program-item__photo-wrap\">\n                <img src={image} alt=\"\" className=\"program-item__photo\" loading=\"lazy\" />\n              </div>\n              <h3 className=\"program-item__title\">{title}</h3>\n              <p className=\"program-item__text\">{text}</p>\n            </article>\n          ))}\n        </div>\n      </div>\n    </section>\n  );\n}\n\nexport default ProgramsSection;\n"
+        }
+    ]
+}
